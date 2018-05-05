@@ -1,6 +1,11 @@
 Aspects of project
-- Random Problem Generation
-- GUI (Top Level)
-- Random Figure Generation (vector line drawings)
-- Subject Area Solvers
-- Problem Solution Walkthrough
+- Complete Project
+    - Random Problem Generation
+    - GUI (Top Level)
+    - Random Figure Generation (vector line drawings)
+    - Subject Area Solvers
+    - Problem Solution Walkthrough
+- Version 0.0
+    - [ ] 1 Heat Transfer Problem Generator
+    - [ ] Top Level GUI (able to navigate to heat transfer)
+    - [ ] GUI  to interact with the random problem and insert a solution
