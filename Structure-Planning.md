@@ -10,7 +10,7 @@ Aspects of project
     - [ ] Top Level GUI (able to navigate to heat transfer)
     - [ ] GUI  to interact with the random problem and insert a solution
 
-Folder Structure
+Folder Structure (Version 0.0)
 - Complete ME
     - top_level_script.py
     - GUI folder
