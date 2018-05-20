@@ -9,3 +9,13 @@ Aspects of project
     - [ ] 1 Heat Transfer Problem Generator
     - [ ] Top Level GUI (able to navigate to heat transfer)
     - [ ] GUI  to interact with the random problem and insert a solution
+
+Folder Structure
+- Complete ME
+    - top_level_script.py
+    - GUI folder
+        - GUI files
+        - .....
+    - Heat Transfer
+        - problem_formulation.py
+        - heat_transfer_util.py
