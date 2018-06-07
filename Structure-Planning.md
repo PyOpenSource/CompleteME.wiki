@@ -6,9 +6,12 @@ Aspects of project
     - Subject Area Solvers
     - Problem Solution Walkthrough
 - Version 0.0
-    - [ ] 1 Heat Transfer Problem Generator
+    - [x] 1 Heat Transfer Problem Generator
     - [ ] Top Level GUI (able to navigate to heat transfer)
-    - [ ] GUI  to interact with the random problem and insert a solution
+    - [ ] GUI to interact with the random problem and insert a solution
+- Version 0.1
+    - [ ] The heat transfer problem generator produces physically realizable systems
+    - [ ] 
 
 Folder Structure (Version 0.0)
 - Complete ME
